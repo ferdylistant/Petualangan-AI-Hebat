@@ -1,0 +1,6 @@
+{
+  "name": "Petualangan AI Hebat",
+  "description": "Aplikasi interaktif edukasi AI anak-anak dengan eksplorasi kota masa depan, generator cerita petualangan AI, kuis interaktif, dan studio custom robot.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
