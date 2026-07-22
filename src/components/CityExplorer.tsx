@@ -9,8 +9,8 @@ interface CityExplorerProps {
 }
 
 export const CityExplorer: React.FC<CityExplorerProps> = ({ onEarnStar, onNavigateTab }) => {
-  const cityBgUrl = "/src/assets/images/city_future_ai_1784691334423.jpg";
-  const robiMascotUrl = "/src/assets/images/robi_robot_mascot_1784691322789.jpg";
+  const cityBgUrl = "/assets/images/city_future_ai_1784691334423.jpg";
+  const robiMascotUrl = "/assets/images/robi_robot_mascot_1784691322789.jpg";
 
   const hotspots: Hotspot[] = [
     {
