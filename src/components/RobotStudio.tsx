@@ -9,7 +9,7 @@ interface RobotStudioProps {
 }
 
 export const RobotStudio: React.FC<RobotStudioProps> = ({ onEarnBadge, onEarnStar }) => {
-  const robiMascotUrl = "/src/assets/images/robi_robot_mascot_1784691322789.jpg";
+  const robiMascotUrl = "/assets/images/robi_robot_mascot_1784691322789.jpg";
 
   const [robot, setRobot] = useState<CustomRobot>({
     name: 'Kibo AI-3000',

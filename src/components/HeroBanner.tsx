@@ -11,8 +11,8 @@ export const HeroBanner: React.FC<HeroBannerProps> = ({ onNavigate }) => {
   const [showImageModal, setShowImageModal] = useState(false);
 
   // Hero Image Path generated matching user request image
-  const heroImgUrl = "/src/assets/images/petualangan_ai_hero_1784691305996.jpg";
-  const robiMascotUrl = "/src/assets/images/robi_robot_mascot_1784691322789.jpg";
+  const heroImgUrl = "/assets/images/petualangan_ai_hero_1784691305996.jpg";
+  const robiMascotUrl = "/assets/images/robi_robot_mascot_1784691322789.jpg";
 
   return (
     <div className="relative overflow-hidden bg-gradient-to-b from-sky-100 via-blue-50 to-amber-50 rounded-3xl border-4 border-sky-200 p-6 sm:p-10 shadow-lg">

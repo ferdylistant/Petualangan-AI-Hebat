@@ -4,7 +4,7 @@ import { ChatMessage } from '../types';
 import { sound } from '../utils/sound';
 
 export const RobiChat: React.FC = () => {
-  const robiMascotUrl = "/src/assets/images/robi_robot_mascot_1784691322789.jpg";
+  const robiMascotUrl = "/assets/images/robi_robot_mascot_1784691322789.jpg";
 
   const [messages, setMessages] = useState<ChatMessage[]>([
     {
